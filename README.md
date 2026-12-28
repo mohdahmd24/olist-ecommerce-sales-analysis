@@ -1,40 +1,79 @@
-# Olist E-commerce Sales Analysis
+# Olist E-commerce Data Analysis
 
 ## Project Overview
-This project focuses on analysing e-commerce sales data from Olist using MySQL. The objective is to identify sales trends, evaluate product category performance, analyse seller contributions, and understand freight costs through SQL-based analysis.
+
+An end-to-end e-commerce data analysis project using the Brazilian E-Commerce Public Dataset by Olist.
+
+This project uses Python for Exploratory Data Analysis (EDA) and MySQL for SQL-based business analysis to understand sales performance, product categories, customer behaviour, payment preferences and delivery operations.
 
 ## Business Objectives
-- Analyse overall sales performance.
-- Identify top-performing product categories.
-- Evaluate product demand and average selling prices.
-- Examine order status distribution.
-- Analyse monthly and yearly sales trends.
-- Identify top-performing sellers.
-- Calculate Average Order Value (AOV).
-- Evaluate freight costs across product categories.
 
-## Tools & Technologies
-- **Database:** MySQL
-- **Query Language:** SQL
-- **Documentation:** Microsoft Word
+- Analyse overall e-commerce sales performance.
+- Identify high-performing product categories.
+- Understand customer purchasing behaviour.
+- Examine payment preferences.
+- Evaluate order and delivery performance.
+- Analyse seller contributions and freight costs.
+- Extract actionable business insights.
 
 ## Dataset Overview
-The project uses the Olist Brazilian E-commerce dataset.
 
-The analysis is based on a cleaned sales table containing 112,650 records and 11 columns, including order details, product information, seller IDs, prices, freight values, order status, and timestamps.
+**Dataset:** Brazilian E-Commerce Public Dataset by Olist
 
-## SQL Analysis
-A total of 15 business questions were explored using SQL concepts such as:
+The project uses nine CSV datasets containing information about customers, orders, order items, payments, reviews, products, sellers, geolocation and product category translations.
 
-- Data validation and date conversion
-- Filtering and aggregation
-- GROUP BY and HAVING
-- Subqueries and Common Table Expressions (CTEs)
+The datasets cover multiple aspects of the e-commerce business.
+
+## Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| Python | Exploratory Data Analysis |
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| MySQL | SQL-based business analysis |
+| Google Colab | Python development environment |
+
+## Project Workflow
+
+### 1. Python – Exploratory Data Analysis
+
+- Loaded and inspected the nine datasets.
+- Examined dataset dimensions and data types.
+- Checked duplicate records.
+- Converted date columns into appropriate datetime formats.
+- Investigated missing delivery information.
+- Explored sales, products, customers, payments and delivery performance.
+- Created visualizations to identify business patterns.
+
+### 2. SQL – Business Analysis
+
+Performed SQL analysis using 15 business questions covering:
+
+- Overall sales performance.
+- Revenue by product category.
+- Product demand and average pricing.
+- Order status distribution.
+- Monthly and yearly sales trends.
+- Month-over-month revenue growth.
+- Seller performance and ranking.
+- Average Order Value (AOV).
+- Category revenue contribution.
+- Freight cost analysis.
+
+**SQL concepts used:**
+- SELECT, WHERE and GROUP BY
+- Aggregate functions
+- ORDER BY and HAVING
+- Subqueries and CTEs
 - Window functions
-- LAG() and DENSE_RANK()
-- Revenue and freight analysis
+- LAG()
+- DENSE_RANK()
 
 ## Key Business Insights
+
 - Total product revenue reached approximately 13.59 million across 98,666 unique orders.
 - Health & Beauty generated the highest category revenue.
 - Bed, Bath & Table recorded the highest item sales volume.
@@ -43,6 +82,7 @@ A total of 15 business questions were explored using SQL concepts such as:
 - Home Comfort 2 recorded the highest freight-to-product-revenue ratio at 53.97%.
 
 ## Business Recommendations
+
 - Prioritise high-revenue product categories.
 - Maintain availability in high-demand categories.
 - Monitor categories with relatively high freight costs.
@@ -50,16 +90,21 @@ A total of 15 business questions were explored using SQL concepts such as:
 - Track monthly sales trends.
 
 ## Project Limitations
+
 - The dataset covers 2016 to September 2018.
 - September 2018 contains incomplete data.
-- Customer-level information is unavailable.
-- Actual delivery dates are unavailable.
-- Profit and operational expenses are not included.
-- Seller names are unavailable.
+- Some analyses are limited by missing information.
+- Profit and operational expenses are not available, so profitability cannot be measured.
+- Seller names are unavailable in the SQL analysis.
 
 ## Project Files
-- `Olist_SQL_Queries.sql` – SQL queries used for the analysis.
-- `Olist_Project_Documentation.docx` – Business insights, recommendations, and project limitations.
+
+- `Olist_Sales_Analysis.ipynb` – Python EDA notebook.
+- `Olist_SQL_Queries.sql` – SQL business analysis queries.
+- `Olist_Project_Documentation.docx` – Business insights, recommendations and limitations.
 
 ## Project Status
-SQL analysis and documentation completed. Power BI dashboard development is the next stage.
+
+Python EDA and SQL analysis completed.
+
+Power BI dashboard development is planned as the next stage.
