@@ -103,8 +103,3 @@ Performed SQL analysis using 15 business questions covering:
 - `Olist_SQL_Queries.sql` – SQL business analysis queries.
 - `Olist_Project_Documentation.docx` – Business insights, recommendations and limitations.
 
-## Project Status
-
-Python EDA and SQL analysis completed.
-
-Power BI dashboard development is planned as the next stage.
